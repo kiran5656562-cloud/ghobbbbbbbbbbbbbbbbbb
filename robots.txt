@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiran5656562-cloud.github.io/ghobbbbbbbbbbbbbbbbbb/sitemap.xml
